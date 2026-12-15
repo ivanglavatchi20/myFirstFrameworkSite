@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JDMFans.com — Legendary Japanese cars</title>
+<meta name="description" content="A photo gallery of legendary JDM cars: browse, filter and save your favourites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { bg: '#0E0F13', surface: '#1A1C23', accent: '#E60012', muted: '#8C93A0', line: '#2a2d37' },
+    fontFamily: { display: ['Rajdhani', 'Arial Narrow', 'sans-serif'], sans: ['Inter', 'system-ui', 'sans-serif'] },
+    keyframes: {
+      rise: { from: { opacity: 0, transform: 'translateY(40px)' }, to: { opacity: 1, transform: 'none' } },
+      sun: { from: { opacity: 0, scale: '.6' }, to: { opacity: 1, scale: '1' } }
+    },
+    animation: { rise: 'rise .8s cubic-bezier(.2,.7,.2,1) both', sun: 'sun 1s cubic-bezier(.2,.7,.2,1) both' }
+  } }
+}
+</script>
+<style type="text/tailwindcss">
+  @layer base {
+    html { scroll-behavior: smooth; }
+    :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  }
+</style>
+</head>
+<body class="bg-bg font-sans text-base leading-relaxed text-[#F2F2F2] antialiased">
+
+<header class="sticky top-0 z-20 border-b border-line bg-surface">
+  <div class="top mx-auto flex min-h-14 max-w-[1200px] items-center justify-between gap-4 px-4 md:px-6">
+    <a href="index.html" class="font-display text-[1.6rem] font-bold tracking-wide">JDM<b class="text-accent">Fans</b></a>
+    <button class="burger group flex h-11 w-11 flex-col items-center justify-center gap-[5px] md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span class="h-0.5 w-6 bg-[#F2F2F2] transition group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45"></span>
+      <span class="h-0.5 w-6 bg-[#F2F2F2] transition group-aria-expanded:opacity-0"></span>
+      <span class="h-0.5 w-6 bg-[#F2F2F2] transition group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45"></span>
+    </button>
+    <nav id="menu" aria-label="Main" class="flex gap-6 max-md:absolute max-md:inset-x-0 max-md:top-full max-md:max-h-0 max-md:flex-col max-md:gap-0 max-md:overflow-hidden max-md:border-b max-md:border-line max-md:bg-surface max-md:transition-all max-md:duration-300 [&>a]:border-b-2 [&>a]:border-transparent [&>a]:py-2 [&>a]:text-muted [&>a]:transition [&>a:hover]:border-accent [&>a:hover]:text-[#F2F2F2] [&>a[aria-current]]:border-accent [&>a[aria-current]]:text-[#F2F2F2] max-md:[&>a]:border-0 max-md:[&>a]:border-b max-md:[&>a]:border-line max-md:[&>a]:p-4">
+      <a href="index.html" aria-current="page">Home</a><a href="gallery.html">Gallery</a><a href="timeline.html">Timeline</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="relative flex min-h-[min(86vh,720px)] items-end overflow-hidden pb-14 pt-24">
+    <div class="sun absolute -right-[8vw] top-1/2 aspect-square w-[clamp(300px,52vw,680px)] -translate-y-1/2 animate-sun rounded-full bg-accent shadow-[0_0_140px_rgba(230,0,18,.35)] [translate:0_var(--py,0px)] motion-reduce:animate-none" aria-hidden="true"></div>
+    <div class="relative mx-auto w-full max-w-[1200px] px-4 md:px-6">
+      <h1 class="font-display text-[clamp(3.2rem,11vw,8.5rem)] font-bold leading-[1.05] tracking-tight [text-shadow:0_2px_24px_rgba(14,15,19,.55)]">
+        <span class="block animate-rise motion-reduce:animate-none">Legends of the</span>
+        <span class="block animate-rise [animation-delay:.12s] motion-reduce:animate-none">Japanese roads</span>
+      </h1>
+      <p class="mt-6 max-w-[34rem] animate-rise text-lg [animation-delay:.35s] [text-shadow:0_1px_12px_rgba(14,15,19,.8)] motion-reduce:animate-none">Thirteen cars that defined Japanese performance, from the 2000GT to the R34. Browse the gallery, filter by brand or decade and save the ones you love.</p>
+      <p class="mt-8 flex animate-rise flex-wrap gap-4 [animation-delay:.35s] motion-reduce:animate-none">
+        <a href="gallery.html" class="inline-flex min-h-12 items-center rounded border border-[#F2F2F2] bg-[#F2F2F2] px-6 font-semibold text-bg transition hover:-translate-y-0.5 hover:bg-white active:translate-y-0">Explore the gallery</a>
+        <a href="timeline.html" class="inline-flex min-h-12 items-center rounded border border-[#F2F2F2] px-6 font-semibold transition hover:bg-[#F2F2F2]/10">View timeline</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto mt-8 flex max-w-[1200px] gap-2 px-4 md:gap-4 md:px-6" aria-label="The collection in numbers">
+    <div class="flex-1 border-l-2 border-accent py-2 pl-3 md:pl-6"><b class="block font-display text-[clamp(2.4rem,7vw,4rem)] font-bold leading-none" data-count="cars">0</b><span class="text-muted">legendary cars</span></div>
+    <div class="flex-1 border-l-2 border-accent py-2 pl-3 md:pl-6"><b class="block font-display text-[clamp(2.4rem,7vw,4rem)] font-bold leading-none" data-count="brands">0</b><span class="text-muted">brands</span></div>
+    <div class="flex-1 border-l-2 border-accent py-2 pl-3 md:pl-6"><b class="block font-display text-[clamp(2.4rem,7vw,4rem)] font-bold leading-none" data-count="decades">0</b><span class="text-muted">decades</span></div>
+  </section>
+
+  <section class="mx-auto mt-20 max-w-[1200px] px-4 md:px-6">
+    <h2 class="mb-6 font-display text-[clamp(1.8rem,4vw,2.6rem)] font-bold leading-none">Featured legends</h2>
+    <div id="featured" class="gap-4 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:pb-4 md:grid md:grid-cols-3 md:gap-6"></div>
+  </section>
+
+  <section id="favs" class="mx-auto mt-20 max-w-[1200px] px-4 md:px-6" hidden>
+    <h2 class="mb-6 font-display text-[clamp(1.8rem,4vw,2.6rem)] font-bold leading-none">Your favourites</h2>
+    <ul id="favlist" class="grid grid-cols-[repeat(auto-fill,minmax(220px,1fr))] gap-4"></ul>
+  </section>
+</main>
+
+<footer class="mt-24 border-t border-line bg-surface py-4">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-4 max-md:flex-col max-md:items-start md:px-6">
+    <a href="index.html" class="font-display text-[1.6rem] font-bold tracking-wide">JDM<b class="text-accent">Fans</b>.com</a>
+    <nav aria-label="Footer" class="flex flex-wrap gap-4 text-muted md:gap-6 [&>a:hover]:text-[#F2F2F2]">
+      <a href="gallery.html">Gallery</a><a href="timeline.html">Timeline</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/cars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
